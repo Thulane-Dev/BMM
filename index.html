@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3"
+      crossorigin="anonymous"
+    />
+
+    <!-- bootstrap-icons  -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+
+    <!-- Poppins  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Roboto  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- AOS animation  -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <!-- Index CSS  -->
+    <link rel="stylesheet" href="assets/css/index.css" />
+
+    <title>BMM</title>
+
+    <style>
+      .hero_background {
+        width: 100%;
+        min-height: 90vh;
+        padding-top: 150px;
+        padding-bottom: 150px;
+        background: linear-gradient(
+            rgba(16, 41, 114, 0.9),
+            /* Top, darker overlay */ rgba(16, 41, 114, 0.7)
+              /* Bottom, lighter overlay */
+          ),
+          url("assets/images/hero_image.jpg") center center / cover no-repeat;
+      }
+
+      .about_background_image {
+        max-width: 400px;
+        min-height: 600px;
+        padding-top: 60px;
+        border-bottom-left-radius: 250px;
+        border-bottom-right-radius: 250px;
+        border-top-left-radius: 250px;
+        border-top-right-radius: 250px;
+        border-bottom: 1050px;
+        background: linear-gradient(
+            rgba(16, 40, 114, 0),
+            /* Top, darker overlay */ rgba(16, 41, 114, 0.7)
+              /* Bottom, lighter overlay */
+          ),
+          url("assets/images/about_image01.jpg") center center / cover no-repeat;
+      }
+
+      .banner {
+        width: 100%;
+        padding-top: 50px;
+        padding-bottom: 50px;
+        background: linear-gradient(
+            rgba(16, 41, 114, 0.9),
+            /* Top, darker overlay */ rgba(16, 41, 114, 0.7)
+              /* Bottom, lighter overlay */
+          ),
+          url("assets/images/banner_background.jpg") center center / cover
+            no-repeat;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="fixed-top">
+      <!-- ======= Contact Banner  ======= -->
+      <section class="contact_banner py-3">
+        <div class="container">
+          <div class="d-flex gap-4">
+            <div class="d-none d-md-block">
+              <p
+                class="mb-0 contact_banner_text d-flex align-items-center gap-3"
+              >
+                <i class="bi bi-envelope"></i>info@bmmenquiries.co.za
+              </p>
+            </div>
+            <p class="mb-0 contact_banner_text d-flex align-items-center gap-3">
+              <i class="bi bi-telephone"></i> 010 442 4890
+            </p>
+            <div class="d-none d-md-block">
+              <p
+                class="mb-0 contact_banner_text d-flex align-items-center gap-3"
+              >
+                <i class="bi bi-telephone"></i> 068 351 7873
+              </p>
+            </div>
+            <div class="d-flex gap-3">
+              <i class="bi bi-whatsapp text-white"></i>
+              <i class="bi bi-facebook text-white"></i>
+              <i class="bi bi-instagram text-white"></i>
+              <i class="bi bi-linkedin text-white"></i>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ======= Navbar  ======= -->
+      <nav
+        class="navbar navbar-expand-lg navbar-light bg-light py-3 shadow d-flex align-items-center"
+      >
+        <div class="container d-flex align-items-center">
+          <a class="navbar-brand" href="#">
+            <h1 class="mb-0 navbar_brand">BBM</h1>
+          </a>
+          <button
+            class="navbar-toggler border-0"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Services</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Contact Us</a>
+              </li>
+            </ul>
+            <div class="d-flex">
+              <button class="btn btn-dark quote_btn rounded-pill px-3">
+                Get A Quote
+              </button>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+
+    <!-- ======= Hero  ======= -->
+    <section class="hero_background">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 col-md-8 overflow_content">
+            <div>
+              <button
+                type="button"
+                class="btn btn-light rounded-pill px-3 d-flex align-items-center gap-1 section_button mb-5"
+                style="font-size: 14px"
+                data-aos="fade-left"
+                data-aos-delay="50"
+                data-aos-duration="1000"
+              >
+                <i class="bi bi-dot dot_icon"></i> Trusted Safety &
+                Environmental Solutions
+              </button>
+              <h1
+                class="text-white fw-bold mb-3 hero_heading"
+                data-aos="fade-left"
+                data-aos-delay="50"
+                data-aos-duration="1000"
+              >
+                Creating Safe, Clean, and Compliant Environments
+              </h1>
+              <p
+                class="text-white"
+                data-aos="fade-left"
+                data-aos-delay="50"
+                data-aos-duration="1000"
+              >
+                BMM delivers reliable pest control, food safety, industrial
+                cleaning, medical waste management, environmental solutions, and
+                fire safety services tailored to your business needs.
+              </p>
+              <button
+                class="btn btn-light light_btn rounded-pill px-3 mt-4"
+                data-aos="fade-left"
+                data-aos-delay="50"
+                data-aos-duration="1000"
+              >
+                Book A Service
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Services 1  ======= -->
+    <section>
+      <div class="row mx-0 overflow_content">
+        <div
+          class="col-6 col-md-4 border"
+          data-aos="zoom-in"
+          data-aos-delay="50"
+          data-aos-duration="1000"
+        >
+          <div class="row px-2 py-5">
+            <div class="col-12 col-md-auto mb-3">
+              <div class="service_circle">
+                <i class="bi bi-bug service_icon"></i>
+              </div>
+            </div>
+            <div class="col">
+              <h5 class="text-capitalize">pest control</h5>
+              <p class="d-flex align-items-center gap-2 mb-0 text-secondary">
+                read more <span><i class="bi bi-chevron-right"></i></span>
+              </p>
+            </div>
+          </div>
+        </div>
+        <!-- end col item  -->
+        <div
+          class="col-6 col-md-4 border"
+          data-aos="zoom-in"
+          data-aos-delay="50"
+          data-aos-duration="1000"
+        >
+          <div class="row px-2 py-5">
+            <div class="col-12 col-md-auto mb-3">
+              <div class="service_circle">
+                <i class="bi bi-shield-check service_icon"></i>
+              </div>
+            </div>
+            <div class="col">
+              <h5 class="text-capitalize">food safety</h5>
+              <p class="d-flex align-items-center gap-2 mb-0 text-secondary">
+                read more <span><i class="bi bi-chevron-right"></i></span>
+              </p>
+            </div>
+          </div>
+        </div>
+        <!-- end col item  -->
+        <div
+          class="col-6 col-md-4 border"
+          data-aos="zoom-in"
+          data-aos-delay="50"
+          data-aos-duration="1000"
+        >
+          <div class="row px-2 py-5">
+            <div class="col-12 col-md-auto mb-3">
+              <div class="service_circle">
+                <i class="bi bi-brush service_icon"></i>
+              </div>
+            </div>
+            <div class="col">
+              <h5 class="text-capitalize">industrial cleaning</h5>
+              <p class="d-flex align-items-center gap-2 mb-0 text-secondary">
+                read more <span><i class="bi bi-chevron-right"></i></span>
+              </p>
+            </div>
+          </div>
+        </div>
+        <!-- end col item  -->
+        <div
+          class="col-6 col-md-4 border"
+          data-aos="zoom-in"
+          data-aos-delay="50"
+          data-aos-duration="1000"
+        >
+          <div class="row px-2 py-5">
+            <div class="col-12 col-md-auto mb-3">
+              <div class="service_circle">
+                <i class="bi bi-trash3 service_icon"></i>
+              </div>
+            </div>
+            <div class="col">
+              <h5 class="text-capitalize">medical waste management</h5>
+              <p class="d-flex align-items-center gap-2 mb-0 text-secondary">
+                read more <span><i class="bi bi-chevron-right"></i></span>
+              </p>
+            </div>
+          </div>
+        </div>
+        <!-- end col item  -->
+        <div
+          class="col-6 col-md-4 border"
+          data-aos="zoom-in"
+          data-aos-delay="50"
+          data-aos-duration="1000"
+        >
+          <div class="row px-2 py-5">
+            <div class="col-12 col-md-auto mb-3">
+              <div class="service_circle">
+                <i class="bi bi-leaf service_icon"></i>
+              </div>
+            </div>
+            <div class="col">
+              <h5 class="text-capitalize">environmental solutions</h5>
+              <p class="d-flex align-items-center gap-2 mb-0 text-secondary">
+                read more <span><i class="bi bi-chevron-right"></i></span>
+              </p>
+            </div>
+          </div>
+        </div>
+        <!-- end col item  -->
+        <div
+          class="col-6 col-md-4 border"
+          data-aos="zoom-in"
+          data-aos-delay="50"
+          data-aos-duration="1000"
+        >
+          <div class="row px-2 py-5">
+            <div class="col-12 col-md-auto mb-3">
+              <div class="service_circle">
+                <i class="bi bi-fire service_icon"></i>
+              </div>
+            </div>
+            <div class="col">
+              <h5 class="text-capitalize">fire safety</h5>
+              <p class="d-flex align-items-center gap-2 mb-0 text-secondary">
+                read more <span><i class="bi bi-chevron-right"></i></span>
+              </p>
+            </div>
+          </div>
+        </div>
+        <!-- end col item  -->
+      </div>
+    </section>
+
+    <!-- ======= About  ======= -->
+    <section class="section_spacing container">
+      <div class="row overflow_content">
+        <div
+          class="col-12 col-lg-6 mb-5"
+          data-aos="fade-right"
+          data-aos-delay="50"
+          data-aos-duration="1000"
+        >
+          <div class="about_background_image">
+            <img
+              src="assets/images/about_avatar_03.png"
+              alt=""
+              class="about_secondary_images"
+            />
+            <div class="d-flex justify-content-end">
+              <img
+                src="assets/images/about_avatar_04.png"
+                alt=""
+                class="about_secondary_images_right"
+                style="margin-top: 50%"
+              />
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-lg-6 mb-5">
+          <button
+            type="button"
+            class="btn btn-light rounded-pill px-3 d-flex align-items-center gap-1 section_button mb-3"
+            style="font-size: 14px"
+            data-aos="fade-right"
+            data-aos-delay="50"
+            data-aos-duration="1000"
+          >
+            <i class="bi bi-dot dot_icon"></i> About BMM
+          </button>
+          <h1
+            class="fw-bold mb-5"
+            data-aos="fade-right"
+            data-aos-delay="50"
+            data-aos-duration="1000"
+          >
+            Protecting People,
+            <span class="span_color">Businesses, and Communities</span>
+          </h1>
+          <p
+            class="text-secondary"
+            data-aos="fade-right"
+            data-aos-delay="50"
+            data-aos-duration="1000"
+          >
+            BMM is a trusted service provider offering pest control, food
+            safety, industrial cleaning, medical waste management, environmental
+            solutions, and fire safety services. Since 2022, we have grown into
+            a reliable partner for schools, supermarkets, restaurants, and
+            commercial facilities.
+          </p>
+          <p
+            class="text-secondary"
+            data-aos="fade-right"
+            data-aos-delay="50"
+            data-aos-duration="1000"
+          >
+            We deliver tailored, sustainable solutions using skilled
+            professionals, modern equipment, and eco-friendly products to ensure
+            safe, hygienic, and fully compliant environments. At BMM, we are
+            committed to quality, reliability, and customer satisfaction in
+            everything we do.
+          </p>
+          <button
+            class="btn btn-dark primary_btn rounded-pill px-3 mt-3"
+            data-aos="fade-right"
+            data-aos-delay="50"
+            data-aos-duration="1000"
+          >
+            Book A Service
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Founder ======= -->
+    <div class="grey_background">
+      <section class="mt-5 container">
+        <div class="row overflow_content">
+          <div class="col-12 col-md-6 col-lg-7 mb-4 overflow_content">
+            <div>
+              <h1
+                class="fw-bold mb-3"
+                data-aos="fade-right"
+                data-aos-delay="50"
+                data-aos-duration="1000"
+              >
+                Leading with Passion
+                <span class="span_color">and Purpose</span>
+              </h1>
+              <p
+                class="text-secondary"
+                data-aos="fade-right"
+                data-aos-delay="50"
+                data-aos-duration="1000"
+              >
+                At BMM, we believe that every business deserves a safe, clean,
+                and sustainable environment to thrive. What started as a vision
+                to provide reliable and high-quality service solutions has grown
+                into a company that partners with businesses to ensure
+                compliance, efficiency, and environmental responsibility. Our
+                journey is driven by passion, innovation, and a commitment to
+                excellence, and we continue to evolve to meet the needs of our
+                clients
+              </p>
+            </div>
+          </div>
+          <div
+            class="col-12 col-md-6 col-lg-5 mb-4"
+            data-aos="fade-left"
+            data-aos-delay="50"
+            data-aos-duration="1000"
+          >
+            <div class="message_card_01 px-3 py-5">
+              <h3 class="text-white">Message From the</h3>
+              <h1 class="text-white">Founder</h1>
+              <center>
+                <img
+                  src="assets/images/bmm_founder.png"
+                  alt=""
+                  class="message_avatar"
+                  style="margin-top: 40%"
+                />
+              </center>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ======= Team ======= -->
+    <section class="section_spacing container">
+      <div class="team_card px-3">
+        <div class="row overflow_content">
+          <div
+            class="col-12 col-lg-4 mb-4"
+            data-aos="fade-right"
+            data-aos-delay="50"
+            data-aos-duration="1000"
+          >
+            <h3 class="text-light fw-bold">Leadership</h3>
+            <h6 class="text-light fw-bold mb-4">Team</h6>
+            <p class="text-white">
+              At BMM, we are led by a team of passionate, driven, and visionary
+              leaders dedicated to delivering excellence in pest control, food
+              safety, industrial cleaning, fire safety, and environ- mental
+              management. Our leadership is built on a foundation of innovation,
+              integrity, and impact, ensuring that we not only meet industry
+              standards but set new benchmarks for quality and service
+            </p>
+          </div>
+          <div
+            class="col-12 col-lg-4 mb-4 d-flex align-items-center d-flex justify-content-center"
+            data-aos="zoom-in"
+            data-aos-delay="50"
+            data-aos-duration="1000"
+          >
+            <img
+              src="assets/images/bmm-team.png"
+              alt=""
+              class="message_avatar bg-white"
+            />
+          </div>
+          <div
+            class="col-12 col-lg-4 mb-4"
+            data-aos="fade-left"
+            data-aos-delay="50"
+            data-aos-duration="1000"
+          >
+            <h3 class="text-light fw-bold">Boitumelo Malapile</h3>
+            <h6 class="text-light fw-bold mb-4">Group CEO</h6>
+            <p class="text-white">
+              As the Group CEO of BMM, Boitumelo brings over 11 years of
+              experience in sustainability, project management, and operational
+              excellence. Her pas- sion lies in creating safer, cleaner, and
+              more sustainable environments, and leads BMM with a clear vision
+              for growth, innovation, and long-term partnerships.
+            </p>
+            <p class="text-white">
+              She is committed to empowering teams, driving industry
+              transformation, and ensuring BMM becomes a trusted name in
+              business solutions. With a strong belief in purpose-driven
+              success, she strives to build a company that not only thrives but
+              makes a lasting impact on businesses and communities.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Services  ======= -->
+    <section class="section_spacing grey_background">
+      <center>
+        <button
+          type="button"
+          class="btn btn-light rounded-pill px-3 d-flex align-items-center gap-1 dark_section_btn mb-4"
+          style="font-size: 14px"
+        >
+          <i class="bi bi-dot dot_icon"></i> Services
+        </button>
+        <h1 class="fw-bold mb-5">
+          Comprehensive Safety &
+          <span class="span_color">Environmental Services</span>
+        </h1>
+      </center>
+      <div class="container">
+        <div class="row d-flex justify-content-center overflow_content">
+          <div
+            class="col-12 col-md-6 col-lg-3 mb-5"
+            data-aos="zoom-in"
+            data-aos-delay="50"
+            data-aos-duration="1000"
+          >
+            <div class="bg-white main_service_card h-100">
+              <img
+                src="assets/images/pest_control.jpg"
+                alt=""
+                class="service_image"
+              />
+              <div class="service_card p-3">
+                <center>
+                  <div class="service_circle mb-4">
+                    <i class="bi bi-bug service_icon"></i>
+                  </div>
+                  <h5 class="text-capitalize">pest control</h5>
+                  <p class="text-secondary">
+                    Fumigation, termite & rodent control, weed management, and
+                    compliance monitoring
+                  </p>
+                  <h6
+                    class="text-capitalize mt-3 d-flex justify-content-center d-flex align-items-center gap-2"
+                  >
+                    Read More <span><i class="bi bi-chevron-right"></i></span>
+                  </h6>
+                </center>
+              </div>
+            </div>
+          </div>
+          <!-- end main col  -->
+          <div
+            class="col-12 col-md-6 col-lg-3 mb-5"
+            data-aos="zoom-in"
+            data-aos-delay="50"
+            data-aos-duration="1000"
+          >
+            <div class="bg-white main_service_card h-100">
+              <img src="assets/images/food.png" alt="" class="service_image" />
+              <div class="service_card p-3">
+                <center>
+                  <div class="service_circle mb-4">
+                    <i class="bi bi-shield-check service_icon"></i>
+                  </div>
+                  <h5 class="text-capitalize">food safety</h5>
+                  <p class="text-secondary">
+                    HACCP implementation, food safety training, and sanitation
+                    services.
+                  </p>
+                  <h6
+                    class="text-capitalize mt-3 d-flex justify-content-center d-flex align-items-center gap-2"
+                  >
+                    Read More <span><i class="bi bi-chevron-right"></i></span>
+                  </h6>
+                </center>
+              </div>
+            </div>
+          </div>
+          <!-- end main col  -->
+          <div
+            class="col-12 col-md-6 col-lg-3 mb-5"
+            data-aos="zoom-in"
+            data-aos-delay="50"
+            data-aos-duration="1000"
+          >
+            <div class="bg-white main_service_card h-100">
+              <img
+                src="assets/images/industrial.png"
+                alt=""
+                class="service_image"
+              />
+              <div class="service_card p-3">
+                <center>
+                  <div class="service_circle mb-4">
+                    <i class="bi bi-brush service_icon"></i>
+                  </div>
+                  <h5 class="text-capitalize">industrial cleaning</h5>
+                  <p class="text-secondary">
+                    Deep cleaning, factory & warehouse sanitation, and office
+                    maintenance.
+                  </p>
+                  <h6
+                    class="text-capitalize mt-3 d-flex justify-content-center d-flex align-items-center gap-2"
+                  >
+                    Read More <span><i class="bi bi-chevron-right"></i></span>
+                  </h6>
+                </center>
+              </div>
+            </div>
+          </div>
+          <!-- end main col  -->
+          <div
+            class="col-12 col-md-6 col-lg-3 mb-5"
+            data-aos="zoom-in"
+            data-aos-delay="50"
+            data-aos-duration="1000"
+          >
+            <div class="bg-white main_service_card h-100">
+              <img
+                src="assets/images/mdeical.png"
+                alt=""
+                class="service_image"
+              />
+              <div class="service_card p-3">
+                <center>
+                  <div class="service_circle mb-4">
+                    <i class="bi bi-trash3 service_icon"></i>
+                  </div>
+                  <h5 class="text-capitalize">medical waste management</h5>
+                  <p class="text-secondary">
+                    Safe collection, disposal, and compliance for healthcare
+                    facilities
+                  </p>
+                  <h6
+                    class="text-capitalize mt-3 d-flex justify-content-center d-flex align-items-center gap-2"
+                  >
+                    Read More <span><i class="bi bi-chevron-right"></i></span>
+                  </h6>
+                </center>
+              </div>
+            </div>
+          </div>
+          <!-- end main col  -->
+          <div
+            class="col-12 col-md-6 col-lg-3 mb-5"
+            data-aos="zoom-in"
+            data-aos-delay="50"
+            data-aos-duration="1000"
+          >
+            <div class="bg-white main_service_card h-100">
+              <img
+                src="assets/images/enviroment.png"
+                alt=""
+                class="service_image"
+              />
+              <div class="service_card p-3">
+                <center>
+                  <div class="service_circle mb-4">
+                    <i class="bi bi-leaf service_icon"></i>
+                  </div>
+                  <h5 class="text-capitalize">environmental solutions</h5>
+                  <p class="text-secondary">
+                    Waste management, pollution control, and sustainability
+                    compliance audits.
+                  </p>
+                  <h6
+                    class="text-capitalize mt-3 d-flex justify-content-center d-flex align-items-center gap-2"
+                  >
+                    Read More <span><i class="bi bi-chevron-right"></i></span>
+                  </h6>
+                </center>
+              </div>
+            </div>
+          </div>
+          <!-- end main col  -->
+          <div
+            class="col-12 col-md-6 col-lg-3 mb-5"
+            data-aos="zoom-in"
+            data-aos-delay="50"
+            data-aos-duration="1000"
+          >
+            <div class="bg-white main_service_card h-100">
+              <img
+                src="assets/images/fire01.png"
+                alt=""
+                class="service_image"
+              />
+              <div class="service_card p-3">
+                <center>
+                  <div class="service_circle mb-4">
+                    <i class="bi bi-fire service_icon"></i>
+                  </div>
+                  <h5 class="text-capitalize">fire safety</h5>
+                  <p class="text-secondary">
+                    Fire risk assessments, equipment supply & maintenance, and
+                    emergency response training
+                  </p>
+                  <h6
+                    class="text-capitalize mt-3 d-flex justify-content-center d-flex align-items-center gap-2"
+                  >
+                    Read More <span><i class="bi bi-chevron-right"></i></span>
+                  </h6>
+                </center>
+              </div>
+            </div>
+          </div>
+          <!-- end main col  -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= How we work  ======= -->
+    <section class="section_spacing container">
+      <center>
+        <button
+          type="button"
+          class="btn btn-light rounded-pill px-3 d-flex align-items-center gap-1 dark_section_btn mb-4"
+          style="font-size: 14px"
+        >
+          <i class="bi bi-dot dot_icon"></i> How We Work
+        </button>
+        <h1 class="fw-bold mb-5">
+          Partnering
+          <span class="span_color">For Success</span>
+        </h1>
+      </center>
+      <div class="row overflow_content">
+        <div
+          class="col-12 col-md-6 col-lg-4 mb-4"
+          data-aos="fade-up"
+          data-aos-delay="50"
+          data-aos-duration="1000"
+        >
+          <div class="work_card h-100 p-4">
+            <div class="count_container mb-4">
+              <h2 class="count_number mb-0">1</h2>
+            </div>
+            <h5 class="text-white">Understanding Your Needs</h5>
+            <p class="text-white">
+              We work closely with clients to understand their goals and
+              challenges, ensuring services meet expectations and industry
+              standards.
+            </p>
+          </div>
+        </div>
+        <!-- end col item  -->
+        <div
+          class="col-12 col-md-6 col-lg-4 mb-4"
+          data-aos="fade-up"
+          data-aos-delay="50"
+          data-aos-duration="1000"
+        >
+          <div class="work_card h-100 p-4">
+            <div class="count_container mb-4">
+              <h2 class="count_number mb-0">2</h2>
+            </div>
+            <h5 class="text-white">Customized Solutions</h5>
+            <p class="text-white">
+              We create tailored service plans for pest control, food safety,
+              industrial cleaning, medical waste, environmental solutions, and
+              fire safety.
+            </p>
+          </div>
+        </div>
+        <!-- end col item  -->
+        <div
+          class="col-12 col-md-6 col-lg-4 mb-4"
+          data-aos="fade-up"
+          data-aos-delay="50"
+          data-aos-duration="1000"
+        >
+          <div class="work_card h-100 p-4">
+            <div class="count_container mb-4">
+              <h2 class="count_number mb-0">3</h2>
+            </div>
+            <h5 class="text-white">Expert Team & Technology</h5>
+            <p class="text-white">
+              Our trained professionals use advanced tools and eco-friendly
+              products to deliver safe, compliant, and effective results.
+            </p>
+          </div>
+        </div>
+        <!-- end col item  -->
+        <div
+          class="col-12 col-md-6 col-lg-4 mb-4"
+          data-aos="fade-up"
+          data-aos-delay="50"
+          data-aos-duration="1000"
+        >
+          <div class="work_card h-100 p-4">
+            <div class="count_container mb-4">
+              <h2 class="count_number mb-0">4</h2>
+            </div>
+            <h5 class="text-white">Sustainability & Safety</h5>
+            <p class="text-white">
+              We implement eco-friendly practices that protect your employees,
+              customers, and the environment.
+            </p>
+          </div>
+        </div>
+        <!-- end col item  -->
+        <div
+          class="col-12 col-md-6 col-lg-4 mb-4"
+          data-aos="fade-up"
+          data-aos-delay="50"
+          data-aos-duration="1000"
+        >
+          <div class="work_card h-100 p-4">
+            <div class="count_container mb-4">
+              <h2 class="count_number mb-0">5</h2>
+            </div>
+            <h5 class="text-white">Continuous Support</h5>
+            <p class="text-white">
+              We provide ongoing support, regular assessments, and proactive
+              solutions to maintain high standards.
+            </p>
+          </div>
+        </div>
+        <!-- end col item  -->
+        <div
+          class="col-12 col-md-6 col-lg-4 mb-4"
+          data-aos="fade-up"
+          data-aos-delay="50"
+          data-aos-duration="1000"
+        >
+          <div class="work_card h-100 p-4">
+            <div class="count_container mb-4">
+              <h2 class="count_number mb-0">6</h2>
+            </div>
+            <h5 class="text-white">Partnership for Success</h5>
+            <p class="text-white">
+              BMM is a trusted partner, delivering reliable services and
+              building long-term relationships based on performance.
+            </p>
+          </div>
+        </div>
+        <!-- end col item  -->
+      </div>
+    </section>
+
+    <!-- ======= Banner ======= -->
+    <section class="section_spacing banner">
+      <div class="container">
+        <div class="row overflow_content">
+          <div
+            class="col-12 col-md-6 mb-3"
+            data-aos="zoom-in-right"
+            data-aos-delay="50"
+            data-aos-duration="1000"
+          >
+            <center>
+              <img src="assets/images/banner.png" alt="" class="banner_image" />
+            </center>
+          </div>
+          <div
+            class="col-12 col-md-6 mb-3"
+            data-aos="zoom-in-left"
+            data-aos-delay="50"
+            data-aos-duration="1000"
+          >
+            <h1 class="fw-bold mb-5 text-white">Let’s Get in Touch</h1>
+            <form>
+              <div class="row">
+                <div class="col-12 col-md-6">
+                  <div class="mb-3">
+                    <label for="firstName" class="form-label text-white"
+                      >First Name</label
+                    >
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="firstName"
+                      aria-describedby="firstNameHelp"
+                    />
+                  </div>
+                </div>
+                <div class="col-12 col-md-6">
+                  <div class="mb-3">
+                    <label for="lastName" class="form-label text-white"
+                      >Last Name</label
+                    >
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="lastName"
+                      aria-describedby="lastNameHelp"
+                    />
+                  </div>
+                </div>
+              </div>
+
+              <div class="mb-3">
+                <label for="phone" class="form-label text-white">Phone</label>
+                <input
+                  type="number"
+                  class="form-control"
+                  id="phone"
+                  aria-describedby="phoneHelp"
+                />
+              </div>
+              <div class="mb-3">
+                <label for="exampleInputEmail1" class="form-label text-white"
+                  >Email address</label
+                >
+                <input
+                  type="email"
+                  class="form-control"
+                  id="exampleInputEmail1"
+                  aria-describedby="emailHelp"
+                />
+              </div>
+              <div class="mb-3">
+                <label
+                  for="exampleFormControlTextarea1"
+                  class="form-label text-white"
+                  >Message</label
+                >
+                <textarea
+                  class="form-control"
+                  id="exampleFormControlTextarea1"
+                  rows="4"
+                ></textarea>
+              </div>
+              <button class="btn btn-light rounded-pill">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Testimonials ======= -->
+    <section class="container section_spacing">
+      <center>
+        <button
+          type="button"
+          class="btn btn-light rounded-pill px-3 d-flex align-items-center gap-1 dark_section_btn mb-4"
+          style="font-size: 14px"
+        >
+          <i class="bi bi-dot dot_icon"></i> Testimonials
+        </button>
+        <h1 class="fw-bold mb-5">
+          What Our
+          <span class="span_color">Clients Say</span>
+        </h1>
+      </center>
+      <div class="row overflow_content">
+        <div
+          class="col-12 col-md-4 mb-4"
+          data-aos="fade-up"
+          data-aos-delay="50"
+          data-aos-duration="1000"
+        >
+          <div class="border p-4 testimonial_card">
+            <i class="bi bi-person-circle testimonial_icon"></i>
+            <h6 class="my-3">Sipho Dlamini</h6>
+            <div class="d-flex gap-1">
+              <i class="bi bi-star-fill rating_icon"></i>
+              <i class="bi bi-star-fill rating_icon"></i>
+              <i class="bi bi-star-fill rating_icon"></i>
+              <i class="bi bi-star-fill rating_icon"></i>
+              <i class="bi bi-star-fill rating_icon"></i>
+            </div>
+            <p class="text-secondary mt-2">
+              " BMM delivers reliable, professional service. Their team is
+              responsive, compliant, and consistently exceeds our expectations.
+              "
+            </p>
+          </div>
+        </div>
+        <!-- end col item  -->
+        <div
+          class="col-12 col-md-4 mb-4"
+          data-aos="fade-up"
+          data-aos-delay="50"
+          data-aos-duration="1000"
+        >
+          <div class="border p-4 testimonial_card">
+            <i class="bi bi-person-circle testimonial_icon"></i>
+            <h6 class="my-3">Nomsa Khumalo</h6>
+            <div class="d-flex gap-1">
+              <i class="bi bi-star-fill rating_icon"></i>
+              <i class="bi bi-star-fill rating_icon"></i>
+              <i class="bi bi-star-fill rating_icon"></i>
+              <i class="bi bi-star-fill rating_icon"></i>
+              <i class="bi bi-star-fill rating_icon"></i>
+            </div>
+            <p class="text-secondary mt-2">
+              " We’ve partnered with BMM for multiple services, and the quality
+              and attention to detail are outstanding. Highly recommended. "
+            </p>
+          </div>
+        </div>
+        <!-- end col item  -->
+        <div
+          class="col-12 col-md-4 mb-4"
+          data-aos="fade-up"
+          data-aos-delay="50"
+          data-aos-duration="1000"
+        >
+          <div class="border p-4 testimonial_card">
+            <i class="bi bi-person-circle testimonial_icon"></i>
+            <h6 class="my-3">Thabo Mokoena</h6>
+            <div class="d-flex gap-1">
+              <i class="bi bi-star-fill rating_icon"></i>
+              <i class="bi bi-star-fill rating_icon"></i>
+              <i class="bi bi-star-fill rating_icon"></i>
+              <i class="bi bi-star-fill rating_icon"></i>
+              <i class="bi bi-star-fill rating_icon"></i>
+            </div>
+            <p class="text-secondary mt-2">
+              " BMM’s expertise and commitment to safety have made a noticeable
+              difference in our operations. A trusted partner we rely on. "
+            </p>
+          </div>
+        </div>
+        <!-- end col item  -->
+      </div>
+    </section>
+
+    <!-- ======= Footer ======= -->
+    <section class="footer_container section_spacing">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 col-md-6 col-lg-3 mb-5">
+            <h5 class="text-white mb-3">About BMM</h5>
+            <p class="text-white">
+              <strong>BMM</strong> provides reliable safety, hygiene, and
+              environmental services, delivering compliant and sustainable
+              solutions for businesses.
+            </p>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3 mb-5">
+            <h5 class="text-white mb-3">Products / Services</h5>
+            <p
+              class="text-white text-capitalize d-flex align-items-center gap-2"
+            >
+              pest control <i class="bi bi-chevron-right"></i>
+            </p>
+            <p
+              class="text-white text-capitalize d-flex align-items-center gap-2"
+            >
+              food safety <i class="bi bi-chevron-right"></i>
+            </p>
+            <p
+              class="text-white text-capitalize d-flex align-items-center gap-2"
+            >
+              industrial cleaning <i class="bi bi-chevron-right"></i>
+            </p>
+            <p
+              class="text-white text-capitalize d-flex align-items-center gap-2"
+            >
+              medical waste management <i class="bi bi-chevron-right"></i>
+            </p>
+            <p
+              class="text-white text-capitalize d-flex align-items-center gap-2"
+            >
+              environmental solutions <i class="bi bi-chevron-right"></i>
+            </p>
+            <p
+              class="text-white text-capitalize d-flex align-items-center gap-2"
+            >
+              fire safety <i class="bi bi-chevron-right"></i>
+            </p>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3 mb-5">
+            <h5 class="text-white mb-3">Pages</h5>
+            <p class="text-white text-capitalize">Home</p>
+            <p class="text-white text-capitalize">About</p>
+            <p class="text-white text-capitalize">Services</p>
+            <p class="text-white text-capitalize">Contact Us</p>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <h5 class="text-white mb-3">Contact</h5>
+            <p class="text-white text-capitalize mb-1 fw-bold">Phone</p>
+            <p class="text-white text-capitalize mb-1">010 442 4890</p>
+            <p class="text-white text-capitalize mb-4">068 351 7873</p>
+            <p class="text-white text-capitalize mb-1 fw-bold">Email</p>
+            <p class="text-white mb-4">info@bmmenquiries.co.za</p>
+            <p class="text-white text-capitalize mb-1 fw-bold">Address</p>
+            <p class="text-white text-capitalize mb-1">Kwa-Thema</p>
+            <p class="text-white text-capitalize mb-1">Springs</p>
+            <p class="text-white text-capitalize">1575</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Option 1: Bootstrap Bundle with Popper -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p"
+      crossorigin="anonymous"
+    ></script>
+    <!-- Animation Scripts start  -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+    <!-- Animation Scripts end  -->
+  </body>
+</html>
