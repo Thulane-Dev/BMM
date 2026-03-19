@@ -1,0 +1,32 @@
+:root {
+  --primary_color: #120850;
+  --secondary_color: #0e4085;
+  --orange_color: #f25334;
+  --white_color: rgb(255, 255, 255);
+  --background_color: #f1f3f2;
+}
+
+.about_section_container {
+  background: linear-gradient(135deg, #120850, #0b5694);
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+.about_main_image01 {
+  height: 500px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.about_main_image02 {
+  height: 190px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.service_circle_about {
+  background: linear-gradient(135deg, #120850, #0b5694) !important;
+  color: white !important;
+}

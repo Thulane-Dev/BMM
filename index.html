@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <!-- Required meta tags -->
@@ -49,12 +49,13 @@
         min-height: 90vh;
         padding-top: 150px;
         padding-bottom: 150px;
-        background: linear-gradient(
-            rgba(16, 41, 114, 0.9),
-            /* Top, darker overlay */ rgba(16, 41, 114, 0.7)
+        background:
+          linear-gradient(
+            rgba(16, 40, 114, 0.349),
+            /* Top, darker overlay */ rgba(16, 40, 114, 0.271)
               /* Bottom, lighter overlay */
           ),
-          url("assets/images/hero_image.jpg") center center / cover no-repeat;
+          url("assets/images/hero_image_03.png") center center / cover no-repeat;
       }
 
       .about_background_image {
@@ -66,7 +67,8 @@
         border-top-left-radius: 250px;
         border-top-right-radius: 250px;
         border-bottom: 1050px;
-        background: linear-gradient(
+        background:
+          linear-gradient(
             rgba(16, 40, 114, 0),
             /* Top, darker overlay */ rgba(16, 41, 114, 0.7)
               /* Bottom, lighter overlay */
@@ -78,13 +80,14 @@
         width: 100%;
         padding-top: 50px;
         padding-bottom: 50px;
-        background: linear-gradient(
-            rgba(16, 41, 114, 0.9),
-            /* Top, darker overlay */ rgba(16, 41, 114, 0.7)
+        background:
+          linear-gradient(
+            rgba(16, 40, 114, 0.434),
+            /* Top, darker overlay */ rgba(16, 40, 114, 0.413)
               /* Bottom, lighter overlay */
           ),
-          url("assets/images/banner_background.jpg") center center / cover
-            no-repeat;
+          url("assets/images/contract_industry_banner.png") center center /
+            cover no-repeat;
       }
     </style>
   </head>
@@ -122,11 +125,15 @@
       </section>
       <!-- ======= Navbar  ======= -->
       <nav
-        class="navbar navbar-expand-lg navbar-light bg-light py-3 shadow d-flex align-items-center"
+        class="navbar navbar-expand-lg navbar-light navbar_container py-3 shadow d-flex align-items-center"
       >
         <div class="container d-flex align-items-center">
-          <a class="navbar-brand" href="#">
-            <h1 class="mb-0 navbar_brand">BBM</h1>
+          <a class="navbar-brand" href="index.html">
+            <img
+              src="assets/images/bmm_logo_new.png"
+              alt=""
+              class="navbar_logo"
+            />
           </a>
           <button
             class="navbar-toggler border-0"
@@ -142,22 +149,26 @@
           <div class="collapse navbar-collapse" id="navbarSupportedContent">
             <ul class="navbar-nav me-auto mb-2 mb-lg-0">
               <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="#">Home</a>
+                <a class="nav-link active" aria-current="page" href="index.html"
+                  >Home</a
+                >
               </li>
               <li class="nav-item">
-                <a class="nav-link" href="#">About</a>
+                <a class="nav-link" href="about.html">About</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link" href="#">Services</a>
+                <a class="nav-link" href="services.html">Services</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link" href="#">Contact Us</a>
+                <a class="nav-link" href="contract.html">Contact Us</a>
               </li>
             </ul>
             <div class="d-flex">
-              <button class="btn btn-dark quote_btn rounded-pill px-3">
-                Get A Quote
-              </button>
+              <a href="contract.html">
+                <button class="btn btn-dark quote_btn rounded-pill px-3">
+                  Get A Quote
+                </button>
+              </a>
             </div>
           </div>
         </div>
@@ -199,149 +210,246 @@
                 cleaning, medical waste management, environmental solutions, and
                 fire safety services tailored to your business needs.
               </p>
-              <button
-                class="btn btn-light light_btn rounded-pill px-3 mt-4"
-                data-aos="fade-left"
-                data-aos-delay="50"
-                data-aos-duration="1000"
-              >
-                Book A Service
-              </button>
+              <a href="contract.html">
+                <button
+                  class="btn btn-light light_btn rounded-pill px-3 mt-4"
+                  data-aos="fade-left"
+                  data-aos-delay="50"
+                  data-aos-duration="1000"
+                >
+                  Book A Service
+                </button>
+              </a>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ======= Services 1  ======= -->
-    <section>
-      <div class="row mx-0 overflow_content">
-        <div
-          class="col-6 col-md-4 border"
-          data-aos="zoom-in"
-          data-aos-delay="50"
-          data-aos-duration="1000"
+    <!-- ======= Services  ======= -->
+    <section class="grey_background">
+      <center>
+        <button
+          type="button"
+          class="btn btn-light rounded-pill px-3 d-flex align-items-center gap-1 dark_section_btn mb-4"
+          style="font-size: 14px"
         >
-          <div class="row px-2 py-5">
-            <div class="col-12 col-md-auto mb-3">
-              <div class="service_circle">
-                <i class="bi bi-bug service_icon"></i>
+          <i class="bi bi-dot dot_icon"></i> Services
+        </button>
+        <h1 class="fw-bold mb-5">
+          Comprehensive Safety &
+          <span class="span_color">Environmental Services</span>
+        </h1>
+      </center>
+      <div class="container">
+        <div class="row d-flex justify-content-center overflow_content">
+          <div
+            class="col-12 col-md-6 col-lg-3 mb-5"
+            data-aos="zoom-in"
+            data-aos-delay="50"
+            data-aos-duration="1000"
+          >
+            <div class="bg-white main_service_card h-100">
+              <img
+                src="assets/images/pest_control.jpg"
+                alt=""
+                class="service_image"
+              />
+              <div class="service_card p-3">
+                <center>
+                  <div class="service_circle mb-4">
+                    <i class="bi bi-bug service_icon"></i>
+                  </div>
+                  <h5 class="text-capitalize">pest control</h5>
+                  <p class="text-secondary">
+                    Fumigation, termite & rodent control, weed management, and
+                    compliance monitoring
+                  </p>
+                  <a href="contract.html">
+                    <h6
+                      class="text-capitalize mt-3 d-flex justify-content-center d-flex align-items-center gap-2"
+                    >
+                      Book Service
+                      <span><i class="bi bi-chevron-right"></i></span>
+                    </h6>
+                  </a>
+                </center>
               </div>
             </div>
-            <div class="col">
-              <h5 class="text-capitalize">pest control</h5>
-              <p class="d-flex align-items-center gap-2 mb-0 text-secondary">
-                read more <span><i class="bi bi-chevron-right"></i></span>
-              </p>
-            </div>
           </div>
-        </div>
-        <!-- end col item  -->
-        <div
-          class="col-6 col-md-4 border"
-          data-aos="zoom-in"
-          data-aos-delay="50"
-          data-aos-duration="1000"
-        >
-          <div class="row px-2 py-5">
-            <div class="col-12 col-md-auto mb-3">
-              <div class="service_circle">
-                <i class="bi bi-shield-check service_icon"></i>
+          <!-- end main col  -->
+          <div
+            class="col-12 col-md-6 col-lg-3 mb-5"
+            data-aos="zoom-in"
+            data-aos-delay="50"
+            data-aos-duration="1000"
+          >
+            <div class="bg-white main_service_card h-100">
+              <img src="assets/images/food.png" alt="" class="service_image" />
+              <div class="service_card p-3">
+                <center>
+                  <div class="service_circle mb-4">
+                    <i class="bi bi-shield-check service_icon"></i>
+                  </div>
+                  <h5 class="text-capitalize">food safety</h5>
+                  <p class="text-secondary">
+                    HACCP implementation, food safety training, and sanitation
+                    services.
+                  </p>
+                  <a href="contract.html">
+                    <h6
+                      class="text-capitalize mt-3 d-flex justify-content-center d-flex align-items-center gap-2"
+                    >
+                      Book Service
+                      <span><i class="bi bi-chevron-right"></i></span>
+                    </h6>
+                  </a>
+                </center>
               </div>
             </div>
-            <div class="col">
-              <h5 class="text-capitalize">food safety</h5>
-              <p class="d-flex align-items-center gap-2 mb-0 text-secondary">
-                read more <span><i class="bi bi-chevron-right"></i></span>
-              </p>
-            </div>
           </div>
-        </div>
-        <!-- end col item  -->
-        <div
-          class="col-6 col-md-4 border"
-          data-aos="zoom-in"
-          data-aos-delay="50"
-          data-aos-duration="1000"
-        >
-          <div class="row px-2 py-5">
-            <div class="col-12 col-md-auto mb-3">
-              <div class="service_circle">
-                <i class="bi bi-brush service_icon"></i>
+          <!-- end main col  -->
+          <div
+            class="col-12 col-md-6 col-lg-3 mb-5"
+            data-aos="zoom-in"
+            data-aos-delay="50"
+            data-aos-duration="1000"
+          >
+            <div class="bg-white main_service_card h-100">
+              <img
+                src="assets/images/industrial.png"
+                alt=""
+                class="service_image"
+              />
+              <div class="service_card p-3">
+                <center>
+                  <div class="service_circle mb-4">
+                    <i class="bi bi-brush service_icon"></i>
+                  </div>
+                  <h5 class="text-capitalize">industrial cleaning</h5>
+                  <p class="text-secondary">
+                    Deep cleaning, factory & warehouse sanitation, and office
+                    maintenance.
+                  </p>
+                  <a href="contract.html">
+                    <h6
+                      class="text-capitalize mt-3 d-flex justify-content-center d-flex align-items-center gap-2"
+                    >
+                      Book Service
+                      <span><i class="bi bi-chevron-right"></i></span>
+                    </h6>
+                  </a>
+                </center>
               </div>
             </div>
-            <div class="col">
-              <h5 class="text-capitalize">industrial cleaning</h5>
-              <p class="d-flex align-items-center gap-2 mb-0 text-secondary">
-                read more <span><i class="bi bi-chevron-right"></i></span>
-              </p>
-            </div>
           </div>
-        </div>
-        <!-- end col item  -->
-        <div
-          class="col-6 col-md-4 border"
-          data-aos="zoom-in"
-          data-aos-delay="50"
-          data-aos-duration="1000"
-        >
-          <div class="row px-2 py-5">
-            <div class="col-12 col-md-auto mb-3">
-              <div class="service_circle">
-                <i class="bi bi-trash3 service_icon"></i>
+          <!-- end main col  -->
+          <div
+            class="col-12 col-md-6 col-lg-3 mb-5"
+            data-aos="zoom-in"
+            data-aos-delay="50"
+            data-aos-duration="1000"
+          >
+            <div class="bg-white main_service_card h-100">
+              <img
+                src="assets/images/mdeical.png"
+                alt=""
+                class="service_image"
+              />
+              <div class="service_card p-3">
+                <center>
+                  <div class="service_circle mb-4">
+                    <i class="bi bi-trash3 service_icon"></i>
+                  </div>
+                  <h5 class="text-capitalize">medical waste management</h5>
+                  <p class="text-secondary">
+                    Safe collection, disposal, and compliance for healthcare
+                    facilities
+                  </p>
+                  <a href="contract.html">
+                    <h6
+                      class="text-capitalize mt-3 d-flex justify-content-center d-flex align-items-center gap-2"
+                    >
+                      Book Service
+                      <span><i class="bi bi-chevron-right"></i></span>
+                    </h6>
+                  </a>
+                </center>
               </div>
             </div>
-            <div class="col">
-              <h5 class="text-capitalize">medical waste management</h5>
-              <p class="d-flex align-items-center gap-2 mb-0 text-secondary">
-                read more <span><i class="bi bi-chevron-right"></i></span>
-              </p>
-            </div>
           </div>
-        </div>
-        <!-- end col item  -->
-        <div
-          class="col-6 col-md-4 border"
-          data-aos="zoom-in"
-          data-aos-delay="50"
-          data-aos-duration="1000"
-        >
-          <div class="row px-2 py-5">
-            <div class="col-12 col-md-auto mb-3">
-              <div class="service_circle">
-                <i class="bi bi-leaf service_icon"></i>
+          <!-- end main col  -->
+          <div
+            class="col-12 col-md-6 col-lg-3 mb-5"
+            data-aos="zoom-in"
+            data-aos-delay="50"
+            data-aos-duration="1000"
+          >
+            <div class="bg-white main_service_card h-100">
+              <img
+                src="assets/images/enviroment.png"
+                alt=""
+                class="service_image"
+              />
+              <div class="service_card p-3">
+                <center>
+                  <div class="service_circle mb-4">
+                    <i class="bi bi-leaf service_icon"></i>
+                  </div>
+                  <h5 class="text-capitalize">environmental solutions</h5>
+                  <p class="text-secondary">
+                    Waste management, pollution control, and sustainability
+                    compliance audits.
+                  </p>
+                  <a href="contract.html">
+                    <h6
+                      class="text-capitalize mt-3 d-flex justify-content-center d-flex align-items-center gap-2"
+                    >
+                      Book Service
+                      <span><i class="bi bi-chevron-right"></i></span>
+                    </h6>
+                  </a>
+                </center>
               </div>
             </div>
-            <div class="col">
-              <h5 class="text-capitalize">environmental solutions</h5>
-              <p class="d-flex align-items-center gap-2 mb-0 text-secondary">
-                read more <span><i class="bi bi-chevron-right"></i></span>
-              </p>
-            </div>
           </div>
-        </div>
-        <!-- end col item  -->
-        <div
-          class="col-6 col-md-4 border"
-          data-aos="zoom-in"
-          data-aos-delay="50"
-          data-aos-duration="1000"
-        >
-          <div class="row px-2 py-5">
-            <div class="col-12 col-md-auto mb-3">
-              <div class="service_circle">
-                <i class="bi bi-fire service_icon"></i>
+          <!-- end main col  -->
+          <div
+            class="col-12 col-md-6 col-lg-3 mb-5"
+            data-aos="zoom-in"
+            data-aos-delay="50"
+            data-aos-duration="1000"
+          >
+            <div class="bg-white main_service_card h-100">
+              <img
+                src="assets/images/fire01.png"
+                alt=""
+                class="service_image"
+              />
+              <div class="service_card p-3">
+                <center>
+                  <div class="service_circle mb-4">
+                    <i class="bi bi-fire service_icon"></i>
+                  </div>
+                  <h5 class="text-capitalize">fire safety</h5>
+                  <p class="text-secondary">
+                    Fire risk assessments, equipment supply & maintenance, and
+                    emergency response training
+                  </p>
+                  <a href="contract.html">
+                    <h6
+                      class="text-capitalize mt-3 d-flex justify-content-center d-flex align-items-center gap-2"
+                    >
+                      Book Service
+                      <span><i class="bi bi-chevron-right"></i></span>
+                    </h6>
+                  </a>
+                </center>
               </div>
             </div>
-            <div class="col">
-              <h5 class="text-capitalize">fire safety</h5>
-              <p class="d-flex align-items-center gap-2 mb-0 text-secondary">
-                read more <span><i class="bi bi-chevron-right"></i></span>
-              </p>
-            </div>
           </div>
+          <!-- end main col  -->
         </div>
-        <!-- end col item  -->
       </div>
     </section>
 
@@ -414,20 +522,22 @@
             committed to quality, reliability, and customer satisfaction in
             everything we do.
           </p>
-          <button
-            class="btn btn-dark primary_btn rounded-pill px-3 mt-3"
-            data-aos="fade-right"
-            data-aos-delay="50"
-            data-aos-duration="1000"
-          >
-            Book A Service
-          </button>
+          <a href="contract.html">
+            <button
+              class="btn btn-dark primary_btn rounded-pill px-3 mt-3"
+              data-aos="fade-right"
+              data-aos-delay="50"
+              data-aos-duration="1000"
+            >
+              Book A Service
+            </button>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- ======= Founder ======= -->
-    <div class="grey_background">
+    <!-- ======= Founder Remove ======= -->
+    <div class="grey_background d-none">
       <section class="mt-5 container">
         <div class="row overflow_content">
           <div class="col-12 col-md-6 col-lg-7 mb-4 overflow_content">
@@ -481,8 +591,8 @@
       </section>
     </div>
 
-    <!-- ======= Team ======= -->
-    <section class="section_spacing container">
+    <!-- ======= Team Remove ======= -->
+    <section class="section_spacing container d-none">
       <div class="team_card px-3">
         <div class="row overflow_content">
           <div
@@ -537,215 +647,6 @@
               makes a lasting impact on businesses and communities.
             </p>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======= Services  ======= -->
-    <section class="section_spacing grey_background">
-      <center>
-        <button
-          type="button"
-          class="btn btn-light rounded-pill px-3 d-flex align-items-center gap-1 dark_section_btn mb-4"
-          style="font-size: 14px"
-        >
-          <i class="bi bi-dot dot_icon"></i> Services
-        </button>
-        <h1 class="fw-bold mb-5">
-          Comprehensive Safety &
-          <span class="span_color">Environmental Services</span>
-        </h1>
-      </center>
-      <div class="container">
-        <div class="row d-flex justify-content-center overflow_content">
-          <div
-            class="col-12 col-md-6 col-lg-3 mb-5"
-            data-aos="zoom-in"
-            data-aos-delay="50"
-            data-aos-duration="1000"
-          >
-            <div class="bg-white main_service_card h-100">
-              <img
-                src="assets/images/pest_control.jpg"
-                alt=""
-                class="service_image"
-              />
-              <div class="service_card p-3">
-                <center>
-                  <div class="service_circle mb-4">
-                    <i class="bi bi-bug service_icon"></i>
-                  </div>
-                  <h5 class="text-capitalize">pest control</h5>
-                  <p class="text-secondary">
-                    Fumigation, termite & rodent control, weed management, and
-                    compliance monitoring
-                  </p>
-                  <h6
-                    class="text-capitalize mt-3 d-flex justify-content-center d-flex align-items-center gap-2"
-                  >
-                    Read More <span><i class="bi bi-chevron-right"></i></span>
-                  </h6>
-                </center>
-              </div>
-            </div>
-          </div>
-          <!-- end main col  -->
-          <div
-            class="col-12 col-md-6 col-lg-3 mb-5"
-            data-aos="zoom-in"
-            data-aos-delay="50"
-            data-aos-duration="1000"
-          >
-            <div class="bg-white main_service_card h-100">
-              <img src="assets/images/food.png" alt="" class="service_image" />
-              <div class="service_card p-3">
-                <center>
-                  <div class="service_circle mb-4">
-                    <i class="bi bi-shield-check service_icon"></i>
-                  </div>
-                  <h5 class="text-capitalize">food safety</h5>
-                  <p class="text-secondary">
-                    HACCP implementation, food safety training, and sanitation
-                    services.
-                  </p>
-                  <h6
-                    class="text-capitalize mt-3 d-flex justify-content-center d-flex align-items-center gap-2"
-                  >
-                    Read More <span><i class="bi bi-chevron-right"></i></span>
-                  </h6>
-                </center>
-              </div>
-            </div>
-          </div>
-          <!-- end main col  -->
-          <div
-            class="col-12 col-md-6 col-lg-3 mb-5"
-            data-aos="zoom-in"
-            data-aos-delay="50"
-            data-aos-duration="1000"
-          >
-            <div class="bg-white main_service_card h-100">
-              <img
-                src="assets/images/industrial.png"
-                alt=""
-                class="service_image"
-              />
-              <div class="service_card p-3">
-                <center>
-                  <div class="service_circle mb-4">
-                    <i class="bi bi-brush service_icon"></i>
-                  </div>
-                  <h5 class="text-capitalize">industrial cleaning</h5>
-                  <p class="text-secondary">
-                    Deep cleaning, factory & warehouse sanitation, and office
-                    maintenance.
-                  </p>
-                  <h6
-                    class="text-capitalize mt-3 d-flex justify-content-center d-flex align-items-center gap-2"
-                  >
-                    Read More <span><i class="bi bi-chevron-right"></i></span>
-                  </h6>
-                </center>
-              </div>
-            </div>
-          </div>
-          <!-- end main col  -->
-          <div
-            class="col-12 col-md-6 col-lg-3 mb-5"
-            data-aos="zoom-in"
-            data-aos-delay="50"
-            data-aos-duration="1000"
-          >
-            <div class="bg-white main_service_card h-100">
-              <img
-                src="assets/images/mdeical.png"
-                alt=""
-                class="service_image"
-              />
-              <div class="service_card p-3">
-                <center>
-                  <div class="service_circle mb-4">
-                    <i class="bi bi-trash3 service_icon"></i>
-                  </div>
-                  <h5 class="text-capitalize">medical waste management</h5>
-                  <p class="text-secondary">
-                    Safe collection, disposal, and compliance for healthcare
-                    facilities
-                  </p>
-                  <h6
-                    class="text-capitalize mt-3 d-flex justify-content-center d-flex align-items-center gap-2"
-                  >
-                    Read More <span><i class="bi bi-chevron-right"></i></span>
-                  </h6>
-                </center>
-              </div>
-            </div>
-          </div>
-          <!-- end main col  -->
-          <div
-            class="col-12 col-md-6 col-lg-3 mb-5"
-            data-aos="zoom-in"
-            data-aos-delay="50"
-            data-aos-duration="1000"
-          >
-            <div class="bg-white main_service_card h-100">
-              <img
-                src="assets/images/enviroment.png"
-                alt=""
-                class="service_image"
-              />
-              <div class="service_card p-3">
-                <center>
-                  <div class="service_circle mb-4">
-                    <i class="bi bi-leaf service_icon"></i>
-                  </div>
-                  <h5 class="text-capitalize">environmental solutions</h5>
-                  <p class="text-secondary">
-                    Waste management, pollution control, and sustainability
-                    compliance audits.
-                  </p>
-                  <h6
-                    class="text-capitalize mt-3 d-flex justify-content-center d-flex align-items-center gap-2"
-                  >
-                    Read More <span><i class="bi bi-chevron-right"></i></span>
-                  </h6>
-                </center>
-              </div>
-            </div>
-          </div>
-          <!-- end main col  -->
-          <div
-            class="col-12 col-md-6 col-lg-3 mb-5"
-            data-aos="zoom-in"
-            data-aos-delay="50"
-            data-aos-duration="1000"
-          >
-            <div class="bg-white main_service_card h-100">
-              <img
-                src="assets/images/fire01.png"
-                alt=""
-                class="service_image"
-              />
-              <div class="service_card p-3">
-                <center>
-                  <div class="service_circle mb-4">
-                    <i class="bi bi-fire service_icon"></i>
-                  </div>
-                  <h5 class="text-capitalize">fire safety</h5>
-                  <p class="text-secondary">
-                    Fire risk assessments, equipment supply & maintenance, and
-                    emergency response training
-                  </p>
-                  <h6
-                    class="text-capitalize mt-3 d-flex justify-content-center d-flex align-items-center gap-2"
-                  >
-                    Read More <span><i class="bi bi-chevron-right"></i></span>
-                  </h6>
-                </center>
-              </div>
-            </div>
-          </div>
-          <!-- end main col  -->
         </div>
       </div>
     </section>
@@ -883,16 +784,7 @@
     <section class="section_spacing banner">
       <div class="container">
         <div class="row overflow_content">
-          <div
-            class="col-12 col-md-6 mb-3"
-            data-aos="zoom-in-right"
-            data-aos-delay="50"
-            data-aos-duration="1000"
-          >
-            <center>
-              <img src="assets/images/banner.png" alt="" class="banner_image" />
-            </center>
-          </div>
+          <div class="col-12 col-md-6"></div>
           <div
             class="col-12 col-md-6 mb-3"
             data-aos="zoom-in-left"
@@ -1072,43 +964,68 @@
           </div>
           <div class="col-12 col-md-6 col-lg-3 mb-5">
             <h5 class="text-white mb-3">Products / Services</h5>
-            <p
-              class="text-white text-capitalize d-flex align-items-center gap-2"
-            >
-              pest control <i class="bi bi-chevron-right"></i>
-            </p>
-            <p
-              class="text-white text-capitalize d-flex align-items-center gap-2"
-            >
-              food safety <i class="bi bi-chevron-right"></i>
-            </p>
-            <p
-              class="text-white text-capitalize d-flex align-items-center gap-2"
-            >
-              industrial cleaning <i class="bi bi-chevron-right"></i>
-            </p>
-            <p
-              class="text-white text-capitalize d-flex align-items-center gap-2"
-            >
-              medical waste management <i class="bi bi-chevron-right"></i>
-            </p>
-            <p
-              class="text-white text-capitalize d-flex align-items-center gap-2"
-            >
-              environmental solutions <i class="bi bi-chevron-right"></i>
-            </p>
-            <p
-              class="text-white text-capitalize d-flex align-items-center gap-2"
-            >
-              fire safety <i class="bi bi-chevron-right"></i>
-            </p>
+            <a href="services.html">
+              <p
+                class="text-white text-capitalize d-flex align-items-center gap-2"
+              >
+                pest control <i class="bi bi-chevron-right"></i>
+              </p>
+            </a>
+
+            <a href="services.html">
+              <p
+                class="text-white text-capitalize d-flex align-items-center gap-2"
+              >
+                food safety <i class="bi bi-chevron-right"></i>
+              </p>
+            </a>
+
+            <a href="services.html">
+              <p
+                class="text-white text-capitalize d-flex align-items-center gap-2"
+              >
+                industrial cleaning <i class="bi bi-chevron-right"></i>
+              </p>
+            </a>
+
+            <a href="services.html">
+              <p
+                class="text-white text-capitalize d-flex align-items-center gap-2"
+              >
+                medical waste management <i class="bi bi-chevron-right"></i>
+              </p>
+            </a>
+
+            <a href="services.html">
+              <p
+                class="text-white text-capitalize d-flex align-items-center gap-2"
+              >
+                environmental solutions <i class="bi bi-chevron-right"></i>
+              </p>
+            </a>
+
+            <a href="services.html">
+              <p
+                class="text-white text-capitalize d-flex align-items-center gap-2"
+              >
+                fire safety <i class="bi bi-chevron-right"></i>
+              </p>
+            </a>
           </div>
           <div class="col-12 col-md-6 col-lg-3 mb-5">
             <h5 class="text-white mb-3">Pages</h5>
-            <p class="text-white text-capitalize">Home</p>
-            <p class="text-white text-capitalize">About</p>
-            <p class="text-white text-capitalize">Services</p>
-            <p class="text-white text-capitalize">Contact Us</p>
+            <a href="index.html">
+              <p class="text-white text-capitalize">Home</p>
+            </a>
+            <a href="about.html">
+              <p class="text-white text-capitalize">About</p>
+            </a>
+            <a href="services.html">
+              <p class="text-white text-capitalize">Services</p>
+            </a>
+            <a href="contract.html">
+              <p class="text-white text-capitalize">Contact Us</p>
+            </a>
           </div>
           <div class="col-12 col-md-6 col-lg-3">
             <h5 class="text-white mb-3">Contact</h5>
