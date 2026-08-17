@@ -245,7 +245,7 @@ a {
   background: linear-gradient(135deg, #120850, #0b5694);
 }
 
-/* Contract Us  */
+/* Contact Us  */
 .contract_icon {
   font-size: 40px;
 }
@@ -284,6 +284,21 @@ a {
 
 .about_contact_banner {
   font-size: 60px;
+}
+
+/* New Changes  */
+.red_button {
+  background-color: #ff0000 !important;
+  color: white !important;
+  border: 0px;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.client_image {
+  height: 200px;
+  width: 100%;
+  object-fit: contain;
 }
 
 @media screen and (max-width: 576px) {
